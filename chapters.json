@@ -1,0 +1,72 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01-probability-and-measurement.md",
+    "title": "1. Probability and measurement for performance models",
+    "part": "Markov modeling and solvers"
+  },
+  {
+    "file": "chapters/02-markov-reward-models.md",
+    "title": "2. Modeling systems with Markov chains and rewards",
+    "part": "Markov modeling and solvers"
+  },
+  {
+    "file": "chapters/03-solving-stationary-chains.md",
+    "title": "3. Stationary Markov-chain solvers",
+    "part": "Markov modeling and solvers"
+  },
+  {
+    "file": "chapters/04-steady-state-aggregation.md",
+    "title": "4. Reduce steady-state systems by separating scales",
+    "part": "Markov modeling and solvers"
+  },
+  {
+    "file": "chapters/05-transient-markov-chains.md",
+    "title": "5. Predict Markov-chain behavior before equilibrium",
+    "part": "Markov modeling and solvers"
+  },
+  {
+    "file": "chapters/06-single-station-queues.md",
+    "title": "6. Pick a single-station model that fits the workload",
+    "part": "Queues and network algorithms"
+  },
+  {
+    "file": "chapters/07-network-models.md",
+    "title": "7. Connecting service stations",
+    "part": "Queues and network algorithms"
+  },
+  {
+    "file": "chapters/08-exact-product-form-solvers.md",
+    "title": "8. Exact solvers for product-form networks",
+    "part": "Queues and network algorithms"
+  },
+  {
+    "file": "chapters/09-product-form-approximations.md",
+    "title": "9. Estimating large product-form networks",
+    "part": "Queues and network algorithms"
+  },
+  {
+    "file": "chapters/10-non-product-form-networks.md",
+    "title": "10. Solving networks that do not factor",
+    "part": "Queues and network algorithms"
+  },
+  {
+    "file": "chapters/11-model-based-optimization.md",
+    "title": "11. Designing around a measured bottleneck",
+    "part": "Design, tools, and applications"
+  },
+  {
+    "file": "chapters/12-performance-modeling-tools.md",
+    "title": "12. Choosing a modeling tool and validating its output",
+    "part": "Design, tools, and applications"
+  },
+  {
+    "file": "chapters/13-performance-case-studies.md",
+    "title": "13. Turning system designs into checkable case studies",
+    "part": "Design, tools, and applications"
+  }
+]
